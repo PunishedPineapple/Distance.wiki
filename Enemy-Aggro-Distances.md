@@ -1,0 +1,1 @@
+Aggro ranges presented by this plugin are from the center of the player to the edge of the enemy's hitring.  The current list of known enemy aggro ranges can be found [here](https://punishedpineapple.github.io/DalamudPlugins/Distance/Support/index.html).
