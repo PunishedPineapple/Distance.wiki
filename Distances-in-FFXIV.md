@@ -1,5 +1,5 @@
 # General Information
-FFXIV measures distances in yalms (y), which is the basic unit of the game's internal coordinate system.  By default, this plugin measures distances from the player's center to the ring of the target in two dimensions (height is ignored).
+FFXIV measures distances in yalms[^metersfootnote] (y), which is the basic unit of the game's internal coordinate system.  By default, this plugin measures distances from the player's center to the ring of the target in two dimensions (height is ignored).
 
 # Skill Range and Radius
 The game uses a few different metrics when determining the distances at which skills can be used and hit entities, so please consider the following when taking or using distance measurements:
@@ -44,3 +44,4 @@ Auto attacks appear to have an additional 0.1y range horizontally, such that mel
 
 In rare cases, some enemies appear to have hitrings that are different for targeted and AoE attacks.  The only one I know of for sure is the level 50 Striking Dummy (BNpc ID 541).  In this case, targeted skills use the visible ring, but AoE skills and auto attacks are computed using a ring of 0.5y.  This has not been tested in depth.
 
+[^metersfootnote]: The Japanese-language client presents distances in meters, with them considered to be the same length as yalms in this game.
