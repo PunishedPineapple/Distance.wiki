@@ -37,7 +37,7 @@ While height differentials are rarely encountered during combat in this game, an
 - For targeted AoE skills that originate from you (Spread Shot, Doom Spike, Fuga, etc.), the **targeted** enemy will be hit within the skill's range above or below you, but **all other enemies** within the AoE horizontally must also be within 5y of you vertically to be hit at the same time.
 - For AoE skills that target **and originate** at an entity other than yourself (Flare, Scatter, etc.), the targeted enemy must be within the skill's range of you vertically.  Any other entities within the horizontal radius of the skill from the target must be within 5y of the target vertically to be hit.
 - Healing skills appear to follow the same rules for height differences as the offensive skills described above, but has not been as thoroughly tested (most notably targeted AoE such as Cure III).
-- Enemy skills most likely follow the same rules as well, but are almost impossible to test due to fight, arena, and skill design.
+- Overworld enemies are not able to detect or hit you with more than five yalms vertical distance in most cases.  Boss/instanced enemies most likely follow the same rules as well, but are almost impossible to test due to fight, arena, and skill design.  
 
 # Miscellaneous
 The player's hitring appears to always be 0.5y for the purposes of distance measurement.  It may vary in size when mounted or transformed, but a fixed 0.5y radius appears to be used for all range calculations.  The one pseudo-exception to this seems to be when interacting with gathering nodes while mounted, in which case you can interact an additional 0.5y further away than while on foot.
